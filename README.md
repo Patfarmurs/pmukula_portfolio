@@ -13,7 +13,7 @@ A modern, responsive portfolio website built with React and CSS to showcase my s
 
 ## 🚀 Live Demo
 
-[View Live Portfolio](https://your-portfolio-url.com)
+[View Live Portfolio](https://patrickmukula-portfolio.netlify.app/)
 
 
 ## 🛠️ Built With
@@ -96,8 +96,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Patrick Mukula**
 
-- GitHub: [@patrickmukula](https://github.com/patrickmukula)
-- LinkedIn: [Patrick Mukula](https://linkedin.com/in/patrickmukula)
+- GitHub: [@patrickmukula](https://github.com/Patfarmurs)
+- LinkedIn: [Patrick Mukula](www.linkedin.com/in/patrick-mukula)
 - Email: patrickkeita80@yahoo.com
 
 ## 🙏 Acknowledgments

@@ -5,7 +5,7 @@ export const config = {
   linkedin: 'https://www.linkedin.com/in/patrick-mukula',
   name: 'Patrick Mukula',
   title: 'Software Developer',
-  description: `3 years of crafting elegant solutions with JavaScript, 
+  description: `5 years of crafting elegant solutions with JavaScript, 
   React, Ruby on Rails, modern web technologies, and exceptional UX design`
 };
 

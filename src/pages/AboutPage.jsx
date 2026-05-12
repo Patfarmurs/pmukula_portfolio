@@ -23,7 +23,7 @@ const AboutPage = () => {
                 <h3 className="about-card-title">My Journey</h3>
               </div>
               <p className="about-card-text">
-                With 3 years of experience in software development, I specialize in creating intuitive and performant web applications. My passion lies in combining clean code with beautiful design to deliver exceptional user experiences.
+                With 5 years of experience in software development, I specialize in creating intuitive and performant web applications. My passion lies in combining clean code with beautiful design to deliver exceptional user experiences.
               </p>
               <div className="about-achievements">
                 <p className="about-achievement">

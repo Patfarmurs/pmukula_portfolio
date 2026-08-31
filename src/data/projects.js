@@ -27,13 +27,13 @@ export const projects = [
     year: '2023'
   },
   {
-    title:'Metrick WebApp',
-    desc: 'A mobile web App that display a list of metrics and their details',
+    title:'Lumiere Boutique',
+    desc: 'Luxury fashion e-commerce SPA built with React & Vite — collections,cart, checkout, and responsive design. Built with Claude AI by Anthropic.',
     tech: 'React, JavaScript, CSS',
-    link: 'https://bejewelled-elf-f1e263.netlify.app/',
-    github: 'https://github.com/Patfarmurs/metrics-webapp',
-    image: '/images/Onwart.png',
-    year: '2023'
+    link: 'https://lumiere-boutique.netlify.app/',
+    github: 'https://github.com/Patfarmurs/lumiere-boutique',
+    image: '/images/screenshotLumiere.png',
+    year: '2026'
   },
   {
     title: 'Math Magicians',

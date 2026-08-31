@@ -30,7 +30,7 @@ export const projects = [
     title:'Lumiere Boutique',
     desc: 'Luxury fashion e-commerce SPA built with React & Vite — collections,cart, checkout, and responsive design. Built with Claude AI by Anthropic.',
     tech: 'React, JavaScript, CSS',
-    link: 'https://lumiere-boutique.netlify.app/',
+    link: 'https://lumiereboutique.netlify.app',
     github: 'https://github.com/Patfarmurs/lumiere-boutique',
     image: '/images/screenshotLumiere.png',
     year: '2026'
